@@ -1,0 +1,4 @@
+Read the venture financing documents below and extract these fields:
+Closing Dates, Liquidation Preferences Seniority, Total Purchase Price, Participation Cap,
+Total New Money, Total Debt, Anti-Dilution Type, Dividends Cumulative.
+Write one field per line as "Field: value".

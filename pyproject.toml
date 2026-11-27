@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-improver"
+version = "0.1.0"
+description = "Iteratively improve an LLM extraction prompt by scoring its outputs against ground truth."
+readme = "README.md"
+requires-python = ">=3.10"
+# Exact, tested versions are pinned in requirements.txt.
+dependencies = [
+    "langchain-core>=0.3,<0.4",
+    "langchain-openai>=0.3,<0.4",
+    "openai>=1.60,<2",
+    "pydantic>=2.7,<3",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.40", "pandas>=2.0"]
+dev = ["pytest>=8", "ruff", "flake8", "mypy", "pandas-stubs"]
+
+[project.scripts]
+prompt-improver = "prompt_improver.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "A", "RUF"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["prompt_improver"]
+
+[tool.mypy]
+python_version = "3.10"
+mypy_path = "src"
+files = ["src", "app", "tools"]

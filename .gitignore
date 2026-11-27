@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated data: uploads, run outputs, raw documents
+workspace/
+runs/
+*.zip
+*.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Tool caches and coverage
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Folder names used by older versions of this project
+uploaded_files/
+ai_output/
+outputs/

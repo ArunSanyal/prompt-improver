@@ -1,0 +1,16 @@
+services:
+  prompt-improver:
+    build: .
+    image: prompt-improver:local
+    ports:
+      - "8501:8501"
+    # All keys and the endpoint URL come from your local .env (see .env.example).
+    env_file: .env
+    # Uploads and run results persist in ./workspace on the host.
+    # The container runs as UID 1000. On Linux, create the folder first and make it
+    # writable for that user, otherwise Docker creates it owned by root:
+    #   mkdir -p workspace && sudo chown 1000:1000 workspace
+    # (Docker Desktop on Windows/macOS needs no extra step.)
+    volumes:
+      - ./workspace:/app/workspace
+    restart: unless-stopped

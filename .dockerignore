@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.git
+.venv
+venv
+**/__pycache__
+**/*.egg-info
+.pytest_cache
+workspace
+runs
+tests
+tools

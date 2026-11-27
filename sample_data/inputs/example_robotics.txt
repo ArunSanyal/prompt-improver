@@ -1,0 +1,72 @@
+File Name: example_robotics - Certificate of Incorporation
+Page Number: 1
+AMENDED AND RESTATED CERTIFICATE OF INCORPORATION
+OF
+EXAMPLE ROBOTICS, INC.
+
+Example Robotics, Inc. (the "Corporation"), a corporation organized under the Business
+Corporation Act of the State of Westmarch, hereby certifies that this Amended and Restated
+Certificate of Incorporation was duly adopted by its Board of Directors and stockholders.
+
+ARTICLE FOURTH. The Corporation is authorized to issue 15,000,000 shares of Common
+Stock, $0.0001 par value per share, and 4,000,000 shares of Preferred Stock,
+$0.0001 par value per share, all of which are designated "Series Seed Preferred Stock".
+
+File Name: example_robotics - Certificate of Incorporation
+Page Number: 2
+B. PREFERRED STOCK
+
+1. Dividends. The holders of Series Seed Preferred Stock shall be entitled to receive
+dividends at the rate of 6% of the Original Issue Price per annum, payable only when,
+as and if declared by the Board of Directors. Such dividends are non-cumulative, and no
+right to dividends shall accrue in any year in which no dividend is declared. The
+"Original Issue Price" means $1.25 per share of Series Seed Preferred Stock.
+
+2. Liquidation Preference. Upon any liquidation, dissolution or winding up of the
+Corporation or a Deemed Liquidation Event, the holders of Series Seed Preferred Stock
+shall be paid, before any payment to the holders of Common Stock, an amount per share
+equal to the greater of (i) one times (1x) the Original Issue Price plus declared but
+unpaid dividends, or (ii) the amount payable had such shares converted into Common
+Stock. The Series Seed Preferred Stock shall rank pari passu with any series of
+Preferred Stock created after the date of this Certificate. After that payment, the
+holders of Series Seed Preferred Stock shall not participate further in any remaining
+distribution (non-participating).
+
+3. Anti-Dilution. The Conversion Price shall be adjusted for dilutive issuances on a
+broad-based weighted average basis, counting all outstanding Common Stock, Preferred
+Stock on an as-converted basis, and options reserved under the equity plan.
+
+File Name: example_robotics - Stock Purchase Agreement
+Page Number: 1
+SERIES SEED PREFERRED STOCK PURCHASE AGREEMENT
+
+This Agreement is made as of March 14, 2031 by and among Example Robotics, Inc. and the
+Purchasers listed on Exhibit A. Each Purchaser agrees to buy the number of shares of
+Series Seed Preferred Stock set out opposite its name at a purchase price of
+$1.25 per share. The Closing shall take place remotely on March 14, 2031.
+Counsel C acts as counsel to the Company; Counsel D acts as counsel to the Purchasers.
+No convertible notes, SAFEs or other indebtedness of the Company will be converted
+into shares in connection with this Agreement.
+
+File Name: example_robotics - Stock Purchase Agreement
+Page Number: 9
+EXHIBIT A - SCHEDULE OF PURCHASERS
+
+Purchaser                  Shares       Cash Paid   Closing Date
+Investor Alpha          3,200,000    $4,000,000.00   March 14, 2031
+Investor Beta             800,000    $1,000,000.00   March 14, 2031
+TOTAL                   4,000,000    $5,000,000.00
+
+File Name: example_robotics - Term Sheet
+Page Number: 1
+SUMMARY OF TERMS - SERIES SEED PREFERRED STOCK FINANCING OF EXAMPLE ROBOTICS, INC.
+
+Investors        Investor Alpha (lead) and Investor Beta.
+Amount           $5,000,000.00 in aggregate, all in new cash, in a single closing.
+Price            $1.25 per share (the "Original Issue Price").
+Dividends        6% non-cumulative, when and if declared.
+Liquidation      1x non-participating; pari passu with future series of Preferred.
+Anti-dilution    Broad-based weighted average.
+Counsel          Counsel C (Company); Counsel D (Investors).
+This Summary of Terms is non-binding except for the confidentiality provision.
+

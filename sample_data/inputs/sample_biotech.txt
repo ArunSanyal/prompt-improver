@@ -1,0 +1,65 @@
+File Name: sample_biotech - Certificate of Incorporation
+Page Number: 1
+SECOND AMENDED AND RESTATED CERTIFICATE OF INCORPORATION
+OF
+SAMPLE BIOTECH, INC.
+
+Sample Biotech, Inc. (the "Corporation"), a corporation existing under the Corporations Code of
+the State of Northvale, certifies that this restated certificate was approved by its Board of
+Directors and by the required vote of its stockholders.
+
+ARTICLE IV. The Corporation may issue 40,000,000 shares of Common Stock and
+14,000,000 shares of Preferred Stock, of which 4,000,000 shares are designated
+"Series Seed Preferred Stock" and 3,950,000 shares are designated
+"Series A Preferred Stock". The "Series A Original Issue Price" is $2.50 per share.
+
+File Name: sample_biotech - Certificate of Incorporation
+Page Number: 3
+B. RIGHTS OF PREFERRED STOCK
+
+1. Dividends. The holders of Series A Preferred Stock are entitled to dividends at the
+rate of 8% of the Series A Original Issue Price per annum. Such dividends shall accrue
+from day to day whether or not declared and shall be cumulative; accrued but unpaid
+dividends must be paid before any dividend on Series Seed Preferred Stock or Common Stock.
+
+2. Liquidation. On any liquidation event, the holders of Series A Preferred Stock shall
+be paid first, senior to the holders of Series Seed Preferred Stock and Common Stock,
+one times (1x) the Series A Original Issue Price plus accrued and unpaid dividends.
+After all preferential payments, the Series A Preferred Stock participates with the
+Common Stock on an as-converted basis, provided that the total amount received per share
+of Series A Preferred Stock shall not exceed three times (3x) the Series A Original Issue
+Price (the participation cap).
+
+3. Anti-Dilution. The Series A Conversion Price is subject to adjustment on a
+narrow-based weighted average basis, counting only the outstanding shares of Common
+Stock and Preferred Stock (and not options or other rights to acquire shares).
+
+File Name: sample_biotech - Term Sheet
+Page Number: 1
+SUMMARY OF TERMS - SERIES A PREFERRED STOCK FINANCING OF SAMPLE BIOTECH, INC.
+
+Investors        Investor Beta (lead) and Investor Alpha.
+New money        $8,000,000.00 in cash, in two closings:
+                 Initial Closing on September 2, 2030 and Second Closing on November 20, 2030.
+Note conversion  Outstanding convertible promissory notes with aggregate principal of
+                 $1,500,000.00 convert at the Initial Closing at $2.00 per share
+                 (750,000 shares). Accrued interest is waived.
+Total            Total purchase price of $9,500,000.00, being new cash plus
+                 converted note principal.
+Price            $2.50 per share of Series A Preferred Stock.
+Dividends        8% per annum, cumulative.
+Liquidation      1x, senior to Series Seed; participating, capped at 3x.
+Anti-dilution    Narrow-based weighted average.
+Counsel          Counsel D (Company); Counsel C (Investors).
+
+File Name: sample_biotech - Term Sheet
+Page Number: 2
+SCHEDULE OF CASH PURCHASERS
+
+Purchaser                  Shares       Cash Paid   Closing Date
+Investor Beta           2,400,000    $6,000,000.00   September 2, 2030
+Investor Alpha            800,000    $2,000,000.00   November 20, 2030
+
+Board            Two directors elected by Series A, one by Series Seed, two by Common.
+Binding terms    Only the confidentiality and no-shop provisions are binding.
+

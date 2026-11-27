@@ -1,0 +1,8 @@
+Closing Dates: 2030-09-02; 2030-11-20
+Liquidation Preferences Seniority: Senior
+Total Purchase Price: 9500000.00
+Participation Cap: 3x
+Total New Money: 8000000.00
+Total Debt: 1500000.00
+Anti-Dilution Type: Narrow-Based Weighted Average
+Dividends Cumulative: Yes

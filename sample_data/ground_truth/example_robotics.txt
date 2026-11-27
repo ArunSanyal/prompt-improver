@@ -1,0 +1,8 @@
+Closing Dates: 2031-03-14
+Liquidation Preferences Seniority: Pari Passu
+Total Purchase Price: 5000000.00
+Participation Cap: None
+Total New Money: 5000000.00
+Total Debt: None
+Anti-Dilution Type: Broad-Based Weighted Average
+Dividends Cumulative: No

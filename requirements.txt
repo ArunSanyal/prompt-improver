@@ -1,0 +1,10 @@
+# Runtime (pinned; tested with Python 3.12 on Windows)
+langchain-core==0.3.45
+langchain-openai==0.3.9
+openai==1.76.2
+pydantic==2.14.4
+python-dotenv==1.1.0
+
+# Streamlit UI
+streamlit==1.46.0
+pandas==2.2.3
